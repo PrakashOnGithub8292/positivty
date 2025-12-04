@@ -1,0 +1,82 @@
+ @media (max-width: 768px) {
+   .cards-container {
+     display: none;
+   }
+
+   .slider {
+     display: block;
+   }
+
+   .slide img {
+     width: 100%;
+     border-radius: 12px;
+   }
+
+   .slide {
+     background: linear-gradient(#fff, #f7d8a4);
+     padding: 20px;
+     border-radius: 14px;
+     text-align: center;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+   }
+ }
+
+ @media (max-width: 900px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-col {
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+        padding: 12px 0;
+    }
+
+    .arrow {
+        display: inline-block;
+        transform: rotate(0deg);
+        transition: 0.3s;
+    }
+
+    .footer-col.open .arrow {
+        transform: rotate(180deg);
+    }
+
+    .footer-list {
+        display: none;
+    }
+
+    .footer-col.open .footer-list {
+        display: block;
+    }
+
+    .back-to-top {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+  .mobile-footer {
+    display: block;
+    background: #7b5447;
+    color: #fff;
+    padding: 40px 25px;
+    font-family: Georgia, serif;
+  }
+}
+
+@media (max-width: 768px) {
+  .hidden {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
